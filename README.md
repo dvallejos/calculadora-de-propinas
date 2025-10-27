@@ -5,6 +5,8 @@ Una aplicación web para calcular propinas y el total del consumo en restaurante
 **Autor:** Diego Vallejos  
 **Curso:** React - Código con Juan (Juan de la Torre)
 
+![Calculadora de Propinas](./public/propina.png)
+
 ## Características
 
 - **Menú interactivo**: Selecciona platillos de un menú con precios predefinidos
